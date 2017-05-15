@@ -5,7 +5,7 @@ Strack的API系统跟百度云，阿里云等主流API的登录类似，由用�
 #### 1. 获取API Key
 **Strack**系统中每个用户在使用API时先要获取**API Key**，如下图所示：
 
-![api key](../res/images/api-key.png)
+![api key](https://github.com/cine-use/strack-api-tutorial/blob/master/res/images/api-key.png)
 
 记下自己的用户名login和**API Key**，以及**Strack**的url地址。下文中
 **Strack**的url使用www.strack.com
