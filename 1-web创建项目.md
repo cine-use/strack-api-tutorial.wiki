@@ -4,7 +4,7 @@ boss肯定要找你聊天。所以还是现在Web上创建吧。
 
 先登录Strack的web系统，选择创建项目，如下图所示，请填写项目名称，选择模板，选择项目颜色。
 
-![创建项目](../res/images/create_prj.png)
+![创建项目](https://github.com/cine-use/strack-api-tutorial/blob/master/res/images/create_prj.png)
 
 最后点击“创建”按钮，一个项目就创建好了，这时候记下项目的名字后，后面API中会用到，这里就
 用上图中的“test”了。
